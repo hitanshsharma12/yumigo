@@ -14,10 +14,15 @@ export default function Footer() {
           <div>
             <h4 className="font-display text-lg text-gold mb-4">Quick Links</h4>
             <ul className="space-y-2 font-body text-sm text-cream/60">
-              {['Home', 'Our Cakes', 'Order Now', 'Visit Us'].map(l => (
-                <li key={l}>
-                  <a href={`#${l.toLowerCase().replace(' ', '-')}`} className="hover:text-gold transition-colors">
-                    {l}
+              {[
+                { label: 'Home', href: '#home' },
+                { label: 'Our Cakes', href: '#cakes' },
+                { label: 'Order Now', href: '#order' },
+                { label: 'Visit Us', href: '#visit' },
+              ].map(({ label, href }) => (
+                <li key={label}>
+                  <a href={href} className="hover:text-gold transition-colors">
+                    {label}
                   </a>
                 </li>
               ))}
@@ -44,7 +49,7 @@ export default function Footer() {
             © {new Date().getFullYear()} YumiGo Bakery. All rights reserved.
           </p>
           <p className="font-body text-cream/40 text-xs">
-            Made with 🧡 by Hitansh Sharma
+            Made with ❤️ by Hitech
           </p>
         </div>
       </div>
